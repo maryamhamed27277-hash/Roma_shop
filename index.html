@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Roma Shop</title>
+</head>
+<body>
+  <h1>Roma Shop</h1>
+  <form id="orderForm" enctype="multipart/form-data">
+    <label>إيميلك:</label><input type="email" name="buyerEmail" required><br>
+    <label>رقمك:</label><input type="text" name="buyerPhone" required><br>
+    <label>اسم الحساب:</label><input type="text" name="buyerUsername" required><br>
+    <label>رابط البوست:</label><input type="url" name="buyerPost" required><br>
+    <label>صورة الدفع:</label><input type="file" name="screenshot" accept="image/*" required><br>
+    <button type="submit">إرسال الطلب</button>
+  </form>
+  <script src="app.js"></script>
+</body>
+</html>
